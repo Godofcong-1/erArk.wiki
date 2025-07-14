@@ -1,1 +1,1 @@
-Welcome to the erArk wiki!
+[目录导航地址](https://github.com/Godofcong-1/erArk/wiki/README)
